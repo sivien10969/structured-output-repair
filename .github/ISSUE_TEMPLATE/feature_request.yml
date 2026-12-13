@@ -1,0 +1,12 @@
+name: Feature request
+description: Propose a new repair for a model-output failure mode
+labels: [enhancement]
+body:
+  - type: textarea
+    id: example
+    attributes: {label: Example model output, description: Synthetic example only.}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: Proposed repair and how it should be reported}
+    validations: {required: true}

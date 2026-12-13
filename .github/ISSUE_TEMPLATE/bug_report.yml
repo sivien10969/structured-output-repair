@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a repair that is wrong, missing, or silent
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: Version, placeholder: 0.1.0}
+    validations: {required: true}
+  - type: textarea
+    id: input
+    attributes: {label: Input text, description: Synthetic example only — remove secrets and real user data.}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected value, actions, and warnings}
+    validations: {required: true}
+  - type: textarea
+    id: actual
+    attributes: {label: Actual result}
+    validations: {required: true}
