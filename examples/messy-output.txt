@@ -1,0 +1,15 @@
+Sure! Here is the extracted record:
+
+```json
+{
+  'sku': 'SKU-1001',
+  "title": "Insulated travel mug",
+  "description": "Keeps drinks cold
+for up to 24 hours",
+  'tags': ['kitchen', 'travel',],
+  'in_stock': True,
+  "confidence": 0.97,
+}
+```
+
+Let me know if you need anything else!
