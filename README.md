@@ -75,13 +75,13 @@ Already-valid JSON passes through untouched with empty `actions`/`warnings`.
 
 ```bash
 # From a file
-node src/cli.js response.txt
+npx structured-output-repair response.txt
 
 # From stdin, with the full repair report
-cat response.txt | node src/cli.js --report
+cat response.txt | npx structured-output-repair --report
 
 # Pretty-print the repaired JSON (repairs/warnings go to stderr)
-node src/cli.js --pretty response.txt
+npx structured-output-repair --pretty response.txt
 ```
 
 Exit codes: `0` repaired or already valid, `1` could not repair, `2` usage/IO error.
