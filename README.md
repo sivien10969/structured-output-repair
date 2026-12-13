@@ -18,7 +18,13 @@ quietly ingesting altered data.
 
 ## Install
 
-Not yet published to npm — install from source (Node.js 20+, zero runtime dependencies):
+Published on npm as `structured-output-repair` (Node.js 20+, zero runtime dependencies):
+
+```bash
+npm install structured-output-repair
+```
+
+Or install from source:
 
 ```bash
 git clone https://github.com/sivien10969/structured-output-repair.git
@@ -26,9 +32,6 @@ cd structured-output-repair
 npm test
 npm run example
 ```
-
-Then import from `./src/index.js`, or vendor the folder into your project.
-The examples below use the package name as it will appear once published to npm.
 
 ## Library usage
 
